@@ -1,7 +1,7 @@
-#Microsoft Azure Linux Agent - Frequently Answered Questions
+##Microsoft Azure Linux Agent - Frequently Answered Questions
 
 
-##Revision History
+###Revision History
 
 Revision 0.1 2015-6-10 Revised by: SuperScottz   Update: Drafted this version and added some questions.
 
@@ -10,7 +10,7 @@ Here are answers to questions we are frequently asked. If you have a question no
 
 submit it [here](https://github.com/Azure/WALinuxAgent/issues).
 
-##Contents
+###Contents
 
 1. What is Azure Linux Agent?
 
