@@ -1,5 +1,3 @@
-##Microsoft Azure Linux Agent - Frequently Answered Questions
-
 
 ###Revision History
 
